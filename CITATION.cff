@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "如使用本合成审计基准，请引用此软件。"
+title: "Single-Cell Pseudobulk QC: synthetic scientific-code audit target"
+version: 0.1.0
+date-released: 2026-07-21
+authors:
+  - family-names: "Benchmark"
+    given-names: "Synthetic Audit"
+license: MIT
+type: software

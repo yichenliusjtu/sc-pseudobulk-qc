@@ -1,0 +1,12 @@
+data:
+  seed: 1337
+  donors_per_condition: 4
+  cells_per_donor: 150
+  genes: 90
+  true_de_genes: 6
+  partitions_per_donor: 6
+analysis:
+  fdr: 0.05
+  minimum_abs_log2fc: 0.35
+output:
+  dpi: 150

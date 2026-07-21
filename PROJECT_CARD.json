@@ -1,0 +1,10 @@
+{
+  "slug": "sc-pseudobulk-qc",
+  "title_zh": "单细胞伪总体差异分析",
+  "title_en": "Single-Cell Pseudobulk QC",
+  "domain": "单细胞转录组 / 差异表达 / Data analysis",
+  "difficulty": "Medium",
+  "synthetic_benchmark": true,
+  "scientifically_valid": false,
+  "entrypoint": "python run_demo.py --config configs/default.yaml --output artifacts"
+}
